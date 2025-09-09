@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo - Locura Kaiser</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="logo">Catálogo de Productos</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="carrito.html">Carrito</a></li>
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="busqueda">
+      <input type="text" id="buscar" placeholder="Buscar productos..." onkeyup="filtrarProductos()">
+    </section>
+
+    <!-- TORTAS CUADRADAS -->
+    <section>
+      <h2>Tortas Cuadradas</h2>
+      <div class="producto">
+        <img src="https://tortasdelacasa.com/wp-content/uploads/2024/02/DSC4340-scaled.jpg" alt="Torta Cuadrada de Chocolate">
+        <h3>Torta Cuadrada de Chocolate</h3>
+        <p><strong>$45.000</strong></p>
+        <p class="descripcion">Deliciosa torta de chocolate con capas de ganache y un toque de avellanas. Personalizable con mensajes especiales.</p>
+        <button onclick="agregarCarrito('Torta Cuadrada de Chocolate', 45000)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://i.pinimg.com/originals/26/0a/31/260a31cf5eec34b32902475ed2ad6dca.jpg" alt="Torta Cuadrada de Frutas">
+        <h3>Torta Cuadrada de Frutas</h3>
+        <p><strong>$50.000</strong></p>
+        <p class="descripcion">Una mezcla de frutas frescas y crema chantilly sobre un suave bizcocho de vainilla, ideal para celebraciones.</p>
+        <button onclick="agregarCarrito('Torta Cuadrada de Frutas', 50000)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <!-- TORTAS CIRCULARES -->
+    <section>
+      <h2>Tortas Circulares</h2>
+      <div class="producto">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIVS2Pg1npCWqpk02xFmmBN3IwNjYnsHw4TbTWzYfVPG5fP1uTMYMHaMvEyfxlpIaMjEpQvDBgSThKoccRrFxm3S3D4i_mLuBb5FM20bK5H8Eg9GZZW5kyoj7PTwrgNTVGANesjOCqN_cU/s1600-rw/torta-vainilla-cumplea%25C3%25B1os.jpg" alt="Torta Circular de Vainilla">
+        <h3>Torta Circular de Vainilla</h3>
+        <p><strong>$40.000</strong></p>
+        <p class="descripcion">Bizcocho de vainilla clásico relleno con crema pastelera y cubierto con un glaseado dulce, perfecto para cualquier ocasión.</p>
+        <button onclick="agregarCarrito('Torta Circular de Vainilla', 40000)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://www.elingenio.cl/productos/bizcocho-manjar-lucuma.jpg" alt="Torta Circular de Manjar">
+        <h3>Torta Circular de Manjar</h3>
+        <p><strong>$42.000</strong></p>
+        <p class="descripcion">Torta tradicional chilena con manjar y nueces caramelizadas. Un deleite clásico de nuestra pastelería.</p>
+        <button onclick="agregarCarrito('Torta Circular de Manjar', 42000)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <!-- POSTRES INDIVIDUALES -->
+    <section>
+      <h2>Postres Individuales</h2>
+      <div class="producto">
+        <img src="https://www.gourmet.cl/wp-content/uploads/2016/09/Mousse-de-chocolate-ajustada-web-570x458.jpg" alt="Mousse de Chocolate">
+        <h3>Mousse de Chocolate</h3>
+        <p><strong>$5.000</strong></p>
+        <p class="descripcion">Postre individual cremoso y suave, hecho con chocolate de alta calidad, ideal para los amantes del chocolate.</p>
+        <button onclick="agregarCarrito('Mousse de Chocolate', 5000)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://recetinas.com/wp-content/uploads/2023/07/mousse-de-maracuya.jpg" alt="Mousse de Maracuyá">
+        <h3>Mousse de Maracuyá</h3>
+        <p><strong>$5.500</strong></p>
+        <p class="descripcion">Delicioso mousse refrescante de maracuyá, perfecto para quienes disfrutan sabores tropicales.</p>
+        <button onclick="agregarCarrito('Mousse de Maracuyá', 5500)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://i.pinimg.com/736x/48/76/f6/4876f69623902017e918feb2836a06b0.jpg" alt="Tiramisú Clásico">
+        <h3>Tiramisú Clásico</h3>
+        <p><strong>$5.500</strong></p>
+        <p class="descripcion">Un postre italiano con capas de café, mascarpone y cacao, perfecto para finalizar cualquier comida.</p>
+        <button onclick="agregarCarrito('Tiramisú Clásico', 5500)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <!-- SIN AZÚCAR -->
+    <section>
+      <h2>Productos Sin Azúcar</h2>
+      <div class="producto">
+        <img src="https://dulcesdiabeticos.com/wp-content/uploads/2021/02/Brownie-fit-w-opt.jpg" alt="Brownie Sin Azúcar">
+        <h3>Brownie Sin Azúcar</h3>
+        <p><strong>$4.000</strong></p>
+        <p class="descripcion">Rico y denso, este brownie es perfecto para quienes necesitan evitar el azúcar sin sacrificar sabor.</p>
+        <button onclick="agregarCarrito('Brownie Sin Azúcar', 4000)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://dulcesdiabeticos.com/wp-content/uploads/2016/09/bizcocho-de-naranja-sin-azucar-entero.jpg" alt="Queque de Naranja Sin Azúcar">
+        <h3>Queque de Naranja Sin Azúcar</h3>
+        <p><strong>$48.000</strong></p>
+        <p class="descripcion">Queque ligero y delicioso, endulzado naturalmente, ideal para quienes buscan opciones saludables.</p>
+        <button onclick="agregarCarrito('Queque de Naranja Sin Azúcar', 48000)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://tofuu.getjusto.com/orioneat-local/resized2/fwcmjSWSoucFNEmXN-2400-x.webp" alt="Cheesecake de Frutilla">
+        <h3>Cheesecake de Frutilla</h3>
+        <p><strong>$47.000</strong></p>
+        <p class="descripcion">Suave y cremoso cheesecake de frutilla, perfecto para disfrutar sin culpa.</p>
+        <button onclick="agregarCarrito('Cheesecake de Frutilla', 47000)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <!-- PASTELERÍA TRADICIONAL -->
+    <section>
+      <h2>Pastelería Tradicional</h2>
+      <div class="producto">
+        <img src="https://www.interpatagonia.com/recetas/empanadas_manzana/empanadas-manzana.jpg" alt="Empanada de Manzana">
+        <h3>Empanada de Manzana</h3>
+        <p><strong>$3.000</strong></p>
+        <p class="descripcion">Pastelería tradicional rellena de manzanas especiadas, perfecta para un dulce desayuno o merienda.</p>
+        <button onclick="agregarCarrito('Empanada de Manzana', 3000)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://www.lolitalapastelera.com/wp-content/uploads/Como-hacer-tarta-de-santiago-casera-Receta-de-tarta-de-santiago-original-2.jpg" alt="Tarta de Santiago">
+        <h3>Tarta de Santiago</h3>
+        <p><strong>$6.000</strong></p>
+        <p class="descripcion">Tradicional tarta española hecha con almendras, azúcar y huevos, decorada con la cruz de Santiago.</p>
+        <button onclick="agregarCarrito('Tarta de Santiago', 6000)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://irp-cdn.multiscreensite.com/2af7b8f3/dms3rep/multi/zanahoria.jpg" alt="Pastel de Zanahoria">
+        <h3>Pastel de Zanahoria</h3>
+        <p><strong>$6.500</strong></p>
+        <p class="descripcion">Suave pastel de zanahoria con especias y glaseado cremoso, un clásico de la repostería casera.</p>
+        <button onclick="agregarCarrito('Pastel de Zanahoria', 6500)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <!-- SIN GLUTEN -->
+    <section>
+      <h2>Productos Sin Gluten</h2>
+      <div class="producto">
+        <img src="https://juanllorca.com/wp-content/uploads/2020/05/pan-sin-gluten-receta.jpg" alt="Pan Sin Gluten">
+        <h3>Pan Sin Gluten</h3>
+        <p><strong>$3.500</strong></p>
+        <p class="descripcion">Suave y esponjoso, ideal para sándwiches o acompañar cualquier comida.</p>
+        <button onclick="agregarCarrito('Pan Sin Gluten', 3500)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://www.disfrutandosingluten.es/wp-content/uploads/2017/04/galletas-de-avena-y-platano-sin-gluten.jpg" alt="Galletas de Avena Sin Gluten">
+        <h3>Galletas de Avena Sin Gluten</h3>
+        <p><strong>$4.500</strong></p>
+        <p class="descripcion">Crujientes galletas de avena y plátano sin gluten, ideales para un snack saludable.</p>
+        <button onclick="agregarCarrito('Galletas de Avena Sin Gluten', 4500)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <!-- VEGANOS -->
+    <section>
+      <h2>Productos Veganos</h2>
+      <div class="producto">
+        <img src="https://www.ferrerorocher.com/ar/sites/ferrerorocher20_ar/files/2021-07/chocolate-cake-carousel-1.png?t=1750438253" alt="Torta Vegana de Chocolate y Avellana">
+        <h3>Torta Vegana de Chocolate y Avellana</h3>
+        <p><strong>$50.000</strong></p>
+        <p class="descripcion">Deliciosa torta vegana de chocolate con avellanas, húmeda y sin productos de origen animal.</p>
+        <button onclick="agregarCarrito('Torta Vegana de Chocolate y Avellana', 50000)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://mondaydreams.com/wp-content/uploads/2024/04/Blueberry-Oatmeal-Cookies-0001-web.webp" alt="Galletas Veganas de Avena">
+        <h3>Galletas Veganas de Avena</h3>
+        <p><strong>$4.500</strong></p>
+        <p class="descripcion">Crujientes y sabrosas, hechas con avena integral y sin ingredientes de origen animal.</p>
+        <button onclick="agregarCarrito('Galletas Veganas de Avena', 4500)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <!-- ESPECIALES -->
+    <section>
+      <h2>Tortas Especiales</h2>
+      <div class="producto">
+        <img src="https://i.pinimg.com/736x/f0/b3/c3/f0b3c3fe00c08617076f7636b7f48f52.jpg" alt="Torta Especial de Cumpleaños">
+        <h3>Torta Especial de Cumpleaños</h3>
+        <p><strong>$55.000</strong></p>
+        <p class="descripcion">Diseñada especialmente para celebraciones, personalizable con decoraciones y mensajes únicos.</p>
+        <button onclick="agregarCarrito('Torta Especial de Cumpleaños', 55000)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://i.pinimg.com/736x/c3/f7/db/c3f7db75ac8718e329bdad4e8726d94e.jpg" alt="Torta Especial de Matrimonio">
+        <h3>Torta Especial de Matrimonio</h3>
+        <p><strong>$60.000</strong></p>
+        <p class="descripcion">Elegante y deliciosa, ideal para matrimonios. La estrella de cualquier celebración especial.</p>
+        <button onclick="agregarCarrito('Torta Especial de Matrimonio', 60000)">Agregar al carrito</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Pastelería Locura Kaiser</p>
+  </footer>
+</body>
+</html>

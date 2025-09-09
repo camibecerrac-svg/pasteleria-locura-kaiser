@@ -1,0 +1,218 @@
+/* -------------------
+   Tipografías
+------------------- */
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #FFF5E1; /* Crema pastel */
+  color: #5D4037; /* Marrón oscuro */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Pacifico', cursive;
+  color: #8B4513; /* Chocolate */
+  margin-bottom: 10px;
+}
+
+a {
+  text-decoration: none;
+  color: #8B4513;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #FFC0CB; /* Rosa suave */
+}
+
+/* -------------------
+   Header y navegación
+------------------- */
+header {
+  background: #8B4513;
+  color: #FFF5E1;
+  padding: 20px;
+  text-align: center;
+}
+
+header .logo {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  color: #FFF5E1;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+nav ul li a:hover {
+  background-color: #FFC0CB;
+  color: #5D4037;
+}
+
+/* -------------------
+   Secciones generales
+------------------- */
+section {
+  padding: 30px;
+  text-align: center;
+}
+
+section#promociones {
+  background: #FFC0CB;
+  color: #5D4037;
+  border-radius: 15px;
+  margin: 20px auto;
+  max-width: 800px;
+  padding: 20px;
+}
+
+/* -------------------
+   Productos catálogo
+------------------- */
+.producto {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 15px;
+  display: inline-block;
+  width: 220px;
+  vertical-align: top;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto h3 {
+  color: #8B4513;
+}
+
+.producto button {
+  background: #8B4513;
+  color: #FFF5E1;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.producto button:hover {
+  background: #FFC0CB;
+  color: #5D4037;
+}
+
+/* Imagen de productos */
+.producto img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* Descripción secundaria */
+.producto p.descripcion {
+  color: #B0BEC5; /* gris claro */
+  font-size: 0.9rem;
+}
+
+/* -------------------
+   Formularios
+------------------- */
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: 20px auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: left;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  margin-top: 15px;
+  background: #FFC0CB;
+  color: #5D4037;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form button:hover {
+  background: #8B4513;
+  color: #FFF5E1;
+}
+
+/* -------------------
+   Buscador catálogo
+------------------- */
+#busqueda {
+  text-align: center;
+  margin: 20px;
+}
+
+#buscar {
+  padding: 10px;
+  width: 60%;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+}
+
+/* -------------------
+   Footer
+------------------- */
+footer {
+  background: #5D4037;
+  color: #FFF5E1;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #FFC0CB;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
